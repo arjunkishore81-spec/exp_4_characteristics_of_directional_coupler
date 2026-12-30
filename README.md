@@ -66,11 +66,13 @@ Isolation (dB) = P1-P4
 
 Directivity (dB) = P3-P4
 
----
+<img width="1600" height="793" alt="image" src="https://github.com/user-attachments/assets/4944afdc-0961-4597-9acd-702253178513" />
+
 
 ## Observation
 
-*(Include your own calculation relevant to the experiment.)*
+<img width="1600" height="859" alt="image" src="https://github.com/user-attachments/assets/439e09c2-912d-42f7-b407-79fe20ce4ed5" />
+
 
 
 ## Precautions
@@ -83,4 +85,5 @@ Directivity (dB) = P3-P4
 
 ## Conclusion
 
-*(Write your own.)*
+
+<img width="1600" height="668" alt="image" src="https://github.com/user-attachments/assets/a717155d-ffcc-4fc5-bef1-1af4450c82cf" />
